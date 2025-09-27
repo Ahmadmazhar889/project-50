@@ -1,0 +1,60 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods,loops and switches</title>
+</head>
+<p id="demo"></p>
+<body>
+    <script>
+        var name="John";
+        var course="javascript";
+        document.write("<br>"+name.toUpperCase());
+        document.write("<br>"+course.toLowerCase());
+        document.write("<br>"+name.startsWith("J"));
+        var string="i am learning javascript";
+        var patt=new RegExp("javascript");
+        var result=patt.test(string);
+        document.write("<br>"+result);
+        
+        for(i=0;i<10;i++){
+            document.write("<br> hello"+i);
+        }
+        var fruits=["apple","banana","mango","orange","grapes","kiwi"];
+        var i;
+        var text="";
+        for(i=0;i<fruits.length;i++)
+        {
+            text+=fruits[i]+"<br>";
+        }
+        document.getElementById("demo").innerHTML=text;
+
+        var day;
+        switch(new Date().getDay()){
+            case 0:
+               document.write("<br> sunday");
+                break;
+            case 1:
+                document.write("<br> monday");
+                break;
+            case 2:
+                document.write("<br> tuesday");
+                break;
+            case 3:
+              document.write("<br> wednesday");
+                break;
+            case 4:
+               document.write("<br> thursday");
+                break;
+            case 5:
+                document.write("<br> friday");
+                break;
+            case 6:
+                document.write("<br> saturday");
+                break;
+        }
+
+    </script>
+    
+</body>
+</html>
